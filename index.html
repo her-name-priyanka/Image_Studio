@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Premium Image Studio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Studio</h1>
+  <p>Edit • Enhance • Download</p>
+</header>
+
+<main>
+  <section class="editor-section">
+    <div class="upload-box">
+      <input type="file" id="upload" accept="image/*">
+    </div>
+
+    <div class="canvas-wrapper">
+      <canvas id="canvas"></canvas>
+    </div>
+
+    <button id="download">Download Image</button>
+  </section>
+
+  <section class="control-section">
+    <h2>Adjustments</h2>
+
+    <div class="control">
+      <label>Brightness</label>
+      <input type="range" id="brightness" min="0" max="200" value="100">
+    </div>
+
+    <div class="control">
+      <label>Contrast</label>
+      <input type="range" id="contrast" min="0" max="200" value="100">
+    </div>
+
+    <div class="control">
+      <label>Saturation</label>
+      <input type="range" id="saturation" min="0" max="200" value="100">
+    </div>
+
+    <div class="control">
+      <label>Blur</label>
+      <input type="range" id="blur" min="0" max="10" value="0">
+    </div>
+  </section>
+</main>
+
+<section class="gallery-section">
+  <h2>Saved Images</h2>
+  <div class="gallery" id="gallery"></div>
+</section>
+
+<footer>
+  Made with ❤️ by Priyankaaa
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
